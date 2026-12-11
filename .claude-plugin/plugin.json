@@ -1,0 +1,17 @@
+{
+  "name": "apifox-fast",
+  "version": "0.1.0",
+  "description": "Faster Apifox CLI workflows: batch export snapshots, in-process payload validation, dependency-ordered concurrent writes, and a Windows direct-connect proxy.",
+  "author": {
+    "name": "Langji"
+  },
+  "homepage": "https://github.com/langji3/apifox-fast",
+  "repository": "https://github.com/langji3/apifox-fast",
+  "license": "Apache-2.0",
+  "keywords": [
+    "apifox",
+    "cli",
+    "api-sync",
+    "performance"
+  ]
+}

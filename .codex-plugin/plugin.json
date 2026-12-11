@@ -1,0 +1,34 @@
+{
+  "name": "apifox-fast",
+  "version": "0.1.0",
+  "description": "Faster Apifox CLI workflows: batch export snapshots, in-process payload validation, dependency-ordered concurrent writes, and a Windows direct-connect proxy that bypasses TUN/Fake-IP gateways.",
+  "author": {
+    "name": "Langji"
+  },
+  "homepage": "https://github.com/langji3/apifox-fast",
+  "repository": "https://github.com/langji3/apifox-fast",
+  "license": "Apache-2.0",
+  "keywords": [
+    "apifox",
+    "cli",
+    "api-sync",
+    "performance"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Apifox Fast",
+    "shortDescription": "Speed up Apifox CLI reads, validation and batch writes",
+    "longDescription": "Wraps the official apifox CLI with single-call export snapshots, cached in-process schema validation, digest-based baseline checks, bounded concurrent writes and batch read-back. On Windows it can route requests through the physical network adapter to avoid TUN/Fake-IP timeouts. It never reads or stores API tokens and writes only after explicit user authorization.",
+    "developerName": "Langji",
+    "category": "Coding",
+    "websiteURL": "https://github.com/langji3/apifox-fast",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Check whether the Apifox CLI direct connection works.",
+      "Snapshot this Apifox project and compare it with my API changes."
+    ]
+  }
+}
